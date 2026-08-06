@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Distance.MainPage"
+             Title="Distância Entre dois pontos">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="10" Spacing="25">
+            <Image Source="dist.png" Aspect="AspectFit"/>
+
+            <Label Text="Digite os valores para o primeiro ponto: " FontSize="15"/>
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Label Text="(" FontSize="Large"/> 
+                <Entry x:Name="Ax" Placeholder="ax" Keyboard="Numeric"/>
+                <Label Text="," FontSize="Large"/>
+                <Entry x:Name="Ay" Placeholder="ay" Keyboard="Numeric"/>
+                <Label Text="," FontSize="Large"/>
+                <Entry x:Name="Az" Placeholder="az" Keyboard="Numeric"/>
+                <Label Text=")" FontSize="Large"/> 
+               </HorizontalStackLayout>
+            
+            
+        </VerticalStackLayout>
+        
+        
+    </ScrollView>
+</ContentPage>
